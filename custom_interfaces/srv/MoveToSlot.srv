@@ -1,0 +1,5 @@
+int32 slot_num  
+---
+bool success   
+string message
+
